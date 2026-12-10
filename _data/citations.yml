@@ -2,7 +2,7 @@
 # Refreshed at build time by scripts/fetch_scholar_citations.py; the copy
 # committed here is the fallback used when Scholar refuses the request.
 metadata:
-  last_updated: "2026-12-08"
+  last_updated: "2026-12-10"
 papers:
   "CjYa0N4AAAAJ:-f6ydRqryjwC":
     citations: 285
@@ -17,7 +17,7 @@ papers:
     title: "Neural collapse in the intermediate hidden layers of classification neural networks"
     year: "2023"
   "CjYa0N4AAAAJ:35N4QoGY0k4C":
-    citations: 45
+    citations: 46
     title: "Walrus: A cross-domain foundation model for continuum dynamics"
     year: "2025"
   "CjYa0N4AAAAJ:5nxA0vEk-isC":
@@ -25,7 +25,7 @@ papers:
     title: "Galaxy clustering analysis with SimBIG and the wavelet scattering transform"
     year: "2024"
   "CjYa0N4AAAAJ:70eg2SAEIzsC":
-    citations: 30
+    citations: 29
     title: "AION-1: Omnimodal foundation model for astronomical sciences"
     year: "2026"
   "CjYa0N4AAAAJ:8k81kl-MbHgC":
@@ -49,7 +49,7 @@ papers:
     title: "A Probabilistic Autoencoder for Galaxy SED Reconstruction and Redshift Estimation: Application to Mock SPHEREx Spectrophotometry"
     year: "2026"
   "CjYa0N4AAAAJ:KlAtU1dfN6UC":
-    citations: 224
+    citations: 223
     title: "AstroCLIP: a cross-modal foundation model for galaxies"
     year: "2024"
   "CjYa0N4AAAAJ:M3NEmzRMIkIC":
@@ -89,7 +89,7 @@ papers:
     title: "Field-Level Baryon Acoustic Oscillation Reconstruction of the DESI DR1 Luminous Red Galaxies with Linear Field Transformer (LiFT)"
     year: "2026"
   "CjYa0N4AAAAJ:qxL8FJ1GzNcC":
-    citations: 44
+    citations: 43
     title: "Cosmological constraints from non-Gaussian and nonlinear galaxy clustering using the SimBIG inference framework"
     year: "2024"
   "CjYa0N4AAAAJ:u5HHmVD_uO8C":
