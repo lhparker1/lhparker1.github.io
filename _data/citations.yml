@@ -2,14 +2,14 @@
 # Refreshed at build time by scripts/fetch_scholar_citations.py; the copy
 # committed here is the fallback used when Scholar refuses the request.
 metadata:
-  last_updated: "2026-12-12"
+  last_updated: "2026-12-14"
 papers:
   "CjYa0N4AAAAJ:-f6ydRqryjwC":
-    citations: 288
+    citations: 290
     title: "The well: a large-scale collection of diverse physics simulations for machine learning"
     year: "2025"
   "CjYa0N4AAAAJ:0EnyYjriUFMC":
-    citations: 42
+    citations: 43
     title: "Cosmological constraints from the nonlinear galaxy bispectrum"
     year: "2024"
   "CjYa0N4AAAAJ:2osOgNQ5qMEC":
@@ -29,11 +29,11 @@ papers:
     title: "AION-1: Omnimodal foundation model for astronomical sciences"
     year: "2026"
   "CjYa0N4AAAAJ:8k81kl-MbHgC":
-    citations: 110
+    citations: 109
     title: "Field-level simulation-based inference of galaxy clustering with convolutional neural networks"
     year: "2024"
   "CjYa0N4AAAAJ:9ZlFYXVOiuMC":
-    citations: 109
+    citations: 110
     title: "xval: A continuous number encoding for large language models"
     year: "2023"
   "CjYa0N4AAAAJ:BqipwSGYUEgC":
@@ -49,7 +49,7 @@ papers:
     title: "A Probabilistic Autoencoder for Galaxy SED Reconstruction and Redshift Estimation: Application to Mock SPHEREx Spectrophotometry"
     year: "2026"
   "CjYa0N4AAAAJ:KlAtU1dfN6UC":
-    citations: 224
+    citations: 225
     title: "AstroCLIP: a cross-modal foundation model for galaxies"
     year: "2024"
   "CjYa0N4AAAAJ:M3NEmzRMIkIC":
@@ -61,7 +61,7 @@ papers:
     title: "Cosmological constraints from the redshift-space galaxy skew spectra"
     year: "2024"
   "CjYa0N4AAAAJ:TQgYirikUcIC":
-    citations: 301
+    citations: 302
     title: "Multiple physics pretraining for spatiotemporal surrogate models"
     year: "2024"
   "CjYa0N4AAAAJ:dhFuZR0502QC":
@@ -73,7 +73,7 @@ papers:
     title: "Initial conditions from galaxies: machine-learning subgrid correction to standard reconstruction"
     year: "2025"
   "CjYa0N4AAAAJ:g5m5HwL7SMYC":
-    citations: 4
+    citations: 5
     title: "Field-level Inference from Galaxies: Baryon Acoustic Oscillation Reconstruction"
     year: "2026"
   "CjYa0N4AAAAJ:hMod-77fHWUC":
@@ -88,8 +88,12 @@ papers:
     citations: 0
     title: "Field-Level Baryon Acoustic Oscillation Reconstruction of the DESI DR1 Luminous Red Galaxies with Linear Field Transformer (LiFT)"
     year: "2026"
+  "CjYa0N4AAAAJ:pqnbT2bcN3wC":
+    citations: 0
+    title: "DESIgning the Multimodal Cosmos: constrained realization of CMB lensing, galaxy weak lensing, and kSZ from neural reconstruction of DESI DR1 LRGs"
+    year: "2026"
   "CjYa0N4AAAAJ:qxL8FJ1GzNcC":
-    citations: 45
+    citations: 44
     title: "Cosmological constraints from non-Gaussian and nonlinear galaxy clustering using the SimBIG inference framework"
     year: "2024"
   "CjYa0N4AAAAJ:u5HHmVD_uO8C":
